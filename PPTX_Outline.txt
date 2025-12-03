@@ -1,0 +1,93 @@
+PPTX Presentation Outline: Tuberculosis (TB) and Sustainable Development Goals (SDG)
+
+Slide 1: Title Slide
+- Title: Tuberculosis (TB) and SDG 3
+- Subtitle: Ending TB for Healthy Lives
+- Presenter: Dr. Siddalingaiah H. S.
+- Date: December 2025
+
+Slide 2: Agenda
+- TB Epidemiology and Burden
+- TB Control Strategies
+- SDG 3 and TB
+- TB in India
+- Challenges and Solutions
+- Future Directions
+
+Slide 3: What is TB?
+- Definition: Infectious disease caused by Mycobacterium tuberculosis
+- Types: Pulmonary, Extrapulmonary
+- Transmission: Airborne droplets
+- Image: TB bacteria
+
+Slide 4: Global TB Burden
+- 10 million new cases annually
+- 1.5 million deaths
+- Top 5 countries: India, China, Indonesia, Philippines, Pakistan
+- Statistics chart
+
+Slide 5: TB Symptoms and Diagnosis
+- Symptoms: Cough, fever, weight loss, night sweats
+- Diagnosis: Sputum microscopy, GeneXpert, X-ray
+- Flowchart: Diagnostic algorithm
+
+Slide 6: TB Treatment
+- DOTS strategy
+- Standard regimen: 6 months HRZE/HR
+- Drug-resistant TB: Longer regimens
+- Treatment outcomes: Cure, completion, failure
+
+Slide 7: SDG 3.3
+- Target: End TB epidemic by 2030
+- Indicators: Incidence, mortality, catastrophic costs
+- Progress: 20% reduction in mortality since 2015
+
+Slide 8: TB Prevention
+- BCG vaccination
+- Infection control measures
+- Contact tracing
+- Nutritional support
+
+Slide 9: TB in India
+- 2.8 million cases, 4.9 lakh deaths
+- RNTCP: Free diagnosis and treatment
+- Nikshay: Digital reporting system
+- Statistics: Notification rate 75%
+
+Slide 10: Challenges in TB Control
+- Drug resistance
+- Stigma and discrimination
+- Private sector under-reporting
+- Co-infection with HIV
+- Urban poverty
+
+Slide 11: Innovative Solutions
+- GeneXpert for rapid diagnosis
+- Digital adherence technologies
+- Public-private partnerships
+- Community-based approaches
+
+Slide 12: Case Study: Kerala
+- TB elimination status
+- Strategies: Active case finding, treatment adherence
+- Outcomes: Low incidence and mortality
+
+Slide 13: Future of TB Control
+- New vaccines and drugs
+- Shorter treatment regimens
+- Universal health coverage
+- End TB Strategy 2015-2030
+
+Slide 14: Role of Healthcare Workers
+- Early diagnosis and treatment
+- Patient education and support
+- Stigma reduction
+- Community engagement
+
+Slide 15: Conclusion
+- TB is preventable and curable
+- SDG commitment to end TB
+- Call to action: Invest in TB control
+- Q&A
+
+Note: Use WHO colors (blue and white), include images of affected communities, animations for statistics. Total slides: 15.

@@ -1,0 +1,52 @@
+Learning Video Script: Tuberculosis (TB) and Sustainable Development Goals (SDG)
+
+[Opening Scene: Dramatic music, global map showing TB burden]
+Narrator: "Tuberculosis remains one of the world's deadliest infectious diseases. Join us as we explore TB control and its connection to Sustainable Development Goal 3."
+
+[Scene 1: TB Introduction - 30 seconds]
+[Visual: TB bacteria animation]
+Narrator: "Tuberculosis, or TB, is caused by Mycobacterium tuberculosis. It primarily affects the lungs but can impact any part of the body. TB spreads through airborne droplets when infected people cough or sneeze."
+
+[Visual: Statistics overlay]
+Narrator: "Every year, TB claims 1.5 million lives and infects 10 million people worldwide."
+
+[Scene 2: Global Burden - 45 seconds]
+[Visual: World map with country statistics]
+Narrator: "India bears the highest burden with 2.8 million cases annually. Other high-burden countries include China, Indonesia, Philippines, and Pakistan. TB affects all age groups but is most deadly among people living with HIV."
+
+[Visual: SDG 3 icon]
+Narrator: "SDG 3.3 aims to end the TB epidemic by 2030, reducing deaths by 90% and incidence by 80%."
+
+[Scene 3: Diagnosis and Treatment - 45 seconds]
+[Visual: Laboratory scenes, treatment charts]
+Narrator: "TB diagnosis uses sputum microscopy, rapid molecular tests like GeneXpert, and chest X-rays. Treatment follows the DOTS strategy with a 6-month regimen of antibiotics. Drug-resistant TB requires longer, more complex treatment."
+
+[Visual: Treatment success rates]
+Narrator: "With proper treatment, TB is curable. The global treatment success rate is 83%."
+
+[Scene 4: Prevention and Control - 45 seconds]
+[Visual: Vaccination, masks, healthy living]
+Narrator: "Prevention includes BCG vaccination for infants, infection control in healthcare settings, and contact tracing. Key strategies are early detection, complete treatment, and reducing transmission."
+
+[Scene 5: TB in India - 30 seconds]
+[Visual: Indian flag, RNTCP logo]
+Narrator: "India's Revised National TB Control Programme provides free diagnosis and treatment. Nikshay, the national TB surveillance system, tracks cases digitally. Despite progress, challenges like drug resistance and stigma persist."
+
+[Scene 6: Challenges and Solutions - 45 seconds]
+[Visual: Images of affected communities]
+Narrator: "Major challenges include under-reporting in the private sector, drug resistance, and social stigma. Solutions involve public-private partnerships, new diagnostics, and community engagement to reduce discrimination."
+
+[Scene 7: Future Outlook - 30 seconds]
+[Visual: Hopeful images of research and innovation]
+Narrator: "New vaccines, shorter treatment regimens, and digital tools offer hope for TB elimination. With sustained commitment, we can achieve the SDG target of ending TB."
+
+[Closing Scene: Call to action text]
+Narrator: "TB is preventable and curable. Support TB control efforts in your community. Together, we can end TB."
+
+[End credits with WHO logo]
+
+Video Specifications:
+- Duration: 5-6 minutes
+- Style: Informative with global and local perspectives
+- Voice: Professional male narrator
+- Background music: Motivational and hopeful
